@@ -1,0 +1,4 @@
+vpython>=7.6
+# vpython 7.6 は内部で pkg_resources を使うため、setuptools 81 以降(pkg_resources 削除)では動かない場合がある
+setuptools<81
+pytest>=7
